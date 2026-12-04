@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e268-complete-solver-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e268-complete-solver-2026-11-25/",
+   "decision_id": "fd_99d55af7e47b4c58aa8bd42f",
+   "ip_flagged": 0,
+   "merkle_root": "44471afa788171b02705d68e475ee95bcc408dd6f9d829f613817b546ebb185b",
+   "seal_label": "OMEGA-000000224",
+   "seal_number": 224,
+   "sealed_at": "2026-11-25T13:33:02Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e268_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e268.verify.v1\", \"checks\": 30, \"passed\": 30, \"failed\": [], \"counts\": {\"primary_primary\": {\"z3_exact\": 48, \"exact_cover\": 48, \"consistent_gree"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e268-complete-solver-2026-11-25",
+  "seal": "OMEGA-000000224",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T13:33:02Z",
+  "sealed_merkle_root": "44471afa788171b02705d68e475ee95bcc408dd6f9d829f613817b546ebb185b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
