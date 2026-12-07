@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e268-complete-solver-2026-11-25",
+   "seal": "OMEGA-000000224",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e268_offline.py",
+   "tail": "{\"schema\": \"cain42.e268.verify.v1\", \"checks\": 30, \"passed\": 30, \"failed\": [], \"counts\": {\"primary_primary\": {\"z3_exact\": 48, \"exact_cover\": 48, \"consistent_greedy\": 45, \"accuracy_greedy\": 43, \"table\": 0, \"random\": 0}, \"primary_secondary\": {\"z3_exact\": 37, \"exact_cover\": 42, \"consistent_greedy\": 34, ",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  }
+ ]
+}
